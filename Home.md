@@ -1,0 +1,1 @@
+![](http://www.cnx-software.com/wp-content/uploads/2015/04/NodeMCU_Pinout.png)
